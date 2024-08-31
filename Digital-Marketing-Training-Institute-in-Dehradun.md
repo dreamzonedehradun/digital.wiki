@@ -1,4 +1,6 @@
 
+![Digital marketing post](https://github.com/user-attachments/assets/35784b15-d0ce-4dec-962e-ab0cefca10ac)
+
 Are you looking to build a career in digital marketing? Dehradun, a city known for its education and scenic beauty, is fast becoming a hub for digital marketing education. With numerous institutes offering courses, finding the right [digital marketing training institute in Dehradun](https://craftedu.in/craft-it/digital-marketing-course-in-dehradun/) can set the foundation for a successful career in this dynamic field.
 
 Why Choose a Digital Marketing Career?
